@@ -102,13 +102,8 @@ interests:
 
 ## GitHub Analytics
 
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=aliharirian&theme=synthwave&hide_border=false&include_all_commits=false&count_private=false" />
-</div>
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aliharirian&theme=synthwave&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
-</div>
+![](https://github-readme-streak-stats.herokuapp.com/?user=aliharirian&theme=synthwave&hide_border=false)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=aliharirian&theme=synthwave&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 
 ## Coding & Vibes
